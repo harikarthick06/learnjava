@@ -1,6 +1,6 @@
 import java.util.Scanner;  
 
-public class UnitConverter {
+public class kmtomiles {
 
     // Method to convert kilometers to miles
     public static double convertKmToMiles(double km) {

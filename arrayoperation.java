@@ -1,5 +1,5 @@
 import java.util.*;
-public class Main
+public class arrayoperation
 {
   public static void main(String ags[])
   {

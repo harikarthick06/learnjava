@@ -44,7 +44,7 @@ class Bike extends Vehicle {
 }
 
 // Main class
-public class Main {
+public class Ooopspractice {
     public static void main(String[] args) {
 
         Vehicle v1 = new Car("BMW");

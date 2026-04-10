@@ -1,6 +1,6 @@
 
 import java.util.*;
-public class Main
+public class sortarr
 {
   public static void main(String args[])
   {
@@ -15,14 +15,6 @@ public class Main
       }
     }
     System.out.println(sort);
-    HashSet <Integer>set =new HashSet<>();
-    for(int it :arr)
-    {
-      set.add(it);
-      
-    }
-    System.out.println(set);
-    
   }
 
 }
